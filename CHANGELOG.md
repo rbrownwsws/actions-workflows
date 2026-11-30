@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.6](https://github.com/rbrownwsws/actions-workflows/compare/v1.0.5...v1.0.6) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update actions/create-github-app-token action to v3.4.0 ([#17](https://github.com/rbrownwsws/actions-workflows/issues/17)) ([d89ca78](https://github.com/rbrownwsws/actions-workflows/commit/d89ca78155952419b5c6b2dfaa17fa5d010fbf90))
+* **deps:** update zizmorcore/zizmor-action action to v0.8.1 ([#15](https://github.com/rbrownwsws/actions-workflows/issues/15)) ([192d6e7](https://github.com/rbrownwsws/actions-workflows/commit/192d6e73117e958f79ff369ba2c15f571925ea29))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.2 ([#18](https://github.com/rbrownwsws/actions-workflows/issues/18)) ([e160bbb](https://github.com/rbrownwsws/actions-workflows/commit/e160bbbec39e7afb7a0932c4e58aa498cc6a01de))
+
 ## [1.0.5](https://github.com/rbrownwsws/actions-workflows/compare/v1.0.4...v1.0.5) (2026-10-27)
 
 
