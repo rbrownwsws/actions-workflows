@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/rbrownwsws/actions-workflows/compare/v1.0.6...v1.0.7) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#19](https://github.com/rbrownwsws/actions-workflows/issues/19)) ([57ab122](https://github.com/rbrownwsws/actions-workflows/commit/57ab1225d7b5ad24fb4a396658c6a6f166628074))
+
 ## [1.0.6](https://github.com/rbrownwsws/actions-workflows/compare/v1.0.5...v1.0.6) (2026-11-30)
 
 
