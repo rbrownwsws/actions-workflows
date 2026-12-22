@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.8](https://github.com/rbrownwsws/actions-workflows/compare/v1.0.7...v1.0.8) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update actions/create-github-app-token action to v3.5.0 ([#22](https://github.com/rbrownwsws/actions-workflows/issues/22)) ([c62a76a](https://github.com/rbrownwsws/actions-workflows/commit/c62a76abc47b5d23b561bfa6c3487bb285f7503b))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#21](https://github.com/rbrownwsws/actions-workflows/issues/21)) ([385018c](https://github.com/rbrownwsws/actions-workflows/commit/385018cbb40969260902a406b728b7ac91c92665))
+
 ## [1.0.7](https://github.com/rbrownwsws/actions-workflows/compare/v1.0.6...v1.0.7) (2026-12-11)
 
 
